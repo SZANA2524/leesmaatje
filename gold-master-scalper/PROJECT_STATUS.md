@@ -11,6 +11,7 @@
 | 5 kandidaatstrategieën + random-controle | ✅ Geïmplementeerd |
 | Walk-forward / OOS / stress-test-framework | ✅ Klaar, gevalideerd op null-model |
 | MQL5 Expert Advisor (volledig, met dashboard) | ✅ Geschreven. ⚠️ **Nog niet gecompileerd**: MetaEditor draait niet in deze Linux-cloudomgeving |
+| TradingView Pine Script-versie (backtest op echte koersen) | ✅ Geschreven, ⚠️ nog niet in TradingView geladen. Zie INSTALL.md §F |
 | Test op ECHTE XAUUSD-tickdata | ❌ **Geblokkeerd**: Dukascopy gaf eerst HTTP 429 (rate limit) en reset daarna elke verbinding vanuit deze omgeving |
 | Strategieselectie op basis van echte OOS-resultaten | ❌ Wacht op echte data |
 | Demo-forward-test | ❌ Moet op jouw MT5 (Mac/VPS) gebeuren |
@@ -26,6 +27,7 @@
 gold-master-scalper/
   mql5/Experts/GoldMasterScalperAI.mq5   EA (installeren in MT5)
   mql5/Presets/*.set                     testinstellingen
+  tradingview/GoldMasterScalperAI.pine   TradingView-strategie (backtest)
   research/engine.py                     tick-simulator + kostenmodel
   research/strategies.py                 S1–S5 + random-controle (1:1 met EA-logica)
   research/run_research.py               walk-forward + OOS + stress-test

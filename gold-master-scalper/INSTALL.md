@@ -40,3 +40,26 @@ Er zijn twee opties:
   - de daglimiet (3%);
   - de maximale drawdown (10%, daarna HALT en alles sluiten);
   - 5 orderfouten op rij (daarna PAUZE).
+
+## F. TradingView (backtest op echte goudkoersen, zonder downloaden)
+1. Open op tradingview.com een chart van **OANDA:XAUUSD** (of de XAUUSD van je eigen broker) met timeframe **1 minuut**.
+   Seconden-charts (1s/5s) geven een nauwkeuriger beeld, maar vereisen een Premium-abonnement.
+2. Open de **Pine Editor** onderin.
+3. Plak de inhoud van `tradingview/GoldMasterScalperAI.pine` en klik op **Opslaan** en daarna op **Toevoegen aan grafiek**.
+4. Controleer bij ⚙️ → **Eigenschappen**:
+   - Commissie = **0,16 per contract**. Dat is (spread $0,25 + commissie $0,07) / 2 per order. Wijkt jouw spread af? Neem dan de waarde over die het dashboard toont bij "Commissie in Eigenschappen".
+   - Margin = 1% (al ingesteld).
+5. Open de **Strategy Tester** onderin en bekijk:
+   - Overzicht: netto winst, profit factor, max drawdown;
+   - Lijst met trades.
+   Het dashboard rechtsboven toont dezelfde cijfers in EUR.
+6. **Test eerlijk:**
+   - Kies bij "Test vanaf/tot" eerst een periode om in te stellen, bijvoorbeeld de eerste 2 maanden.
+   - Test daarna met dezelfde instellingen op de maanden erna, zonder nog iets te veranderen.
+   - Alleen dat tweede resultaat telt.
+7. **Stuur mij de resultaten**, dan analyseer ik ze en kies ik de beste strategie. Je kunt de lijst met trades exporteren (Strategy Tester → ⤓ Exporteren) of een screenshot van het overzicht sturen.
+
+**Beperkingen van TradingView:**
+- TradingView test op bars, niet op losse ticks. Bij een kleine TP van $1,48 kan TP én SL binnen één minuut-bar vallen. Zonder Premium ("bar magnifier") gokt TradingView dan de volgorde. Resultaten op een 1-minuut-chart kunnen daardoor te optimistisch of te pessimistisch zijn.
+- Chartprijzen bevatten geen echte spread. Die zit daarom in de commissie.
+- TradingView kan zelf **geen orders plaatsen in MT5**. Automatisch handelen vanuit TradingView kan alleen via webhook-alerts (betaald abonnement) plus een betaalde bridge zoals PineConnector. Dat doe ik niet zonder jouw toestemming. De aanbevolen route is: in TradingView testen, en de MT5-EA laten handelen.

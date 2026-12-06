@@ -3,6 +3,8 @@
 ## 1. Echte tickdata verkrijgen (blokkerend)
 Kies één van de drie routes. Route A of B is het beste: dan test je op data van je eigen broker.
 
+**0. TradingView (snelste route).** Laad `tradingview/GoldMasterScalperAI.pine` (INSTALL.md §F), test alle 5 strategieën en stuur de resultaten.
+
 **A. MT5-export van je eigen broker (aanbevolen)**
 1. Open in MT5 **Bekijken → Symbolen → Ticks**.
 2. Kies XAUUSD en een periode van minimaal 3, liefst 6–12 maanden.
