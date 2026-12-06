@@ -1,0 +1,76 @@
+data: 60 days, 12 weeks, 11,688,961 ticks
+TP distance for EUR 1 net: 1.230 USD/oz
+  momentum test 20260622: IS net    -22.1  OOS net     -9.0 (n=39, wr=0.77, pf=0.77) {'look_s': 15, 'k': 0.7} {'sl_mult': 4.0, 'timeout_s': 1800}
+  momentum test 20260629: IS net    -18.6  OOS net      6.3 (n=28, wr=0.79, pf=1.40) {'look_s': 15, 'k': 0.7} {'sl_mult': 4.0, 'timeout_s': 300}
+  momentum test 20260706: IS net      0.8  OOS net    -10.2 (n=29, wr=0.59, pf=0.62) {'look_s': 15, 'k': 0.7} {'sl_mult': 2.0, 'timeout_s': 1800}
+  momentum test 20260713: IS net      4.0  OOS net     -4.6 (n=33, wr=0.79, pf=0.85) {'look_s': 15, 'k': 0.7} {'sl_mult': 4.0, 'timeout_s': 1800}
+  momentum test 20260720: IS net      8.4  OOS net    -12.2 (n=36, wr=0.75, pf=0.69) {'look_s': 15, 'k': 0.7} {'sl_mult': 4.0, 'timeout_s': 1800}
+  momentum test 20260727: IS net    -21.1  OOS net     -9.0 (n=32, wr=0.75, pf=0.73) {'look_s': 15, 'k': 0.7} {'sl_mult': 4.0, 'timeout_s': 1800}
+  momentum test 20260803: IS net     12.1  OOS net     -0.7 (n=13, wr=0.62, pf=0.92) {'look_s': 5, 'k': 0.5} {'sl_mult': 4.0, 'timeout_s': 300}
+  momentum test 20260810: IS net    -30.7  OOS net    -16.5 (n=29, wr=0.52, pf=0.48) {'look_s': 15, 'k': 0.7} {'sl_mult': 2.0, 'timeout_s': 1800}
+  momentum test 20260817: IS net    -33.3  OOS net    -10.0 (n=33, wr=0.76, pf=0.71) {'look_s': 15, 'k': 0.7} {'sl_mult': 4.0, 'timeout_s': 1800}
+== momentum: OOS {'trades': 272, 'net_eur': -65.85344827585885, 'pf': 0.7465746607836097, 'winrate': 0.7132352941176471, 'exp_eur': -0.2421082657200693, 'maxdd_eur': 79.85344827585922, 'avg_win_eur': 1.0000000000000118, 'avg_loss_eur': -3.3314544650751428, 'trades_per_day': 6.044444444444444} | stress net -99.1  (28s)
+  mean_reversion test 20260622: IS net    -63.3  OOS net    -36.4 (n=85, wr=0.52, pf=0.54) {'tau_s': 30, 'k': 0.5} {'sl_mult': 2.0, 'timeout_s': 300}
+  mean_reversion test 20260629: IS net    -69.7  OOS net    -29.0 (n=87, wr=0.39, pf=0.54) {'tau_s': 30, 'k': 0.5} {'sl_mult': 1.0, 'timeout_s': 1800}
+  mean_reversion test 20260706: IS net    -54.5  OOS net    -50.8 (n=75, wr=0.68, pf=0.50) {'tau_s': 30, 'k': 0.5} {'sl_mult': 4.0, 'timeout_s': 1800}
+  mean_reversion test 20260713: IS net    -87.0  OOS net    -35.5 (n=85, wr=0.56, pf=0.56) {'tau_s': 30, 'k': 0.5} {'sl_mult': 4.0, 'timeout_s': 300}
+  mean_reversion test 20260720: IS net    -78.5  OOS net    -44.6 (n=78, wr=0.46, pf=0.45) {'tau_s': 30, 'k': 0.5} {'sl_mult': 2.0, 'timeout_s': 300}
+  mean_reversion test 20260727: IS net    -86.6  OOS net    -41.5 (n=74, wr=0.28, pf=0.34) {'tau_s': 30, 'k': 0.5} {'sl_mult': 1.0, 'timeout_s': 1800}
+  mean_reversion test 20260803: IS net    -95.4  OOS net    -34.4 (n=90, wr=0.37, pf=0.49) {'tau_s': 30, 'k': 0.5} {'sl_mult': 1.0, 'timeout_s': 1800}
+  mean_reversion test 20260810: IS net   -101.9  OOS net    -23.9 (n=79, wr=0.41, pf=0.57) {'tau_s': 30, 'k': 0.5} {'sl_mult': 1.0, 'timeout_s': 1800}
+  mean_reversion test 20260817: IS net    -79.1  OOS net     -5.2 (n=86, wr=0.80, pf=0.93) {'tau_s': 30, 'k': 0.5} {'sl_mult': 4.0, 'timeout_s': 1800}
+== mean_reversion: OOS {'trades': 739, 'net_eur': -301.3103448275615, 'pf': 0.5476171986228888, 'winrate': 0.4979702300405954, 'exp_eur': -0.4077271242592172, 'maxdd_eur': 319.36206896549254, 'avg_win_eur': 0.9911450524737667, 'avg_loss_eur': -1.7952876661399126, 'trades_per_day': 16.42222222222222} | stress net -397.0  (15s)
+  breakout test 20260622: IS net   -279.8  OOS net    -61.6 (n=221, wr=0.61, pf=0.68) {'box_s': 180, 'max_box_frac': 0.5} {'sl_mult': 2.0, 'timeout_s': 1800}
+  breakout test 20260629: IS net   -232.7  OOS net    -72.9 (n=245, wr=0.60, pf=0.67) {'box_s': 180, 'max_box_frac': 0.5} {'sl_mult': 2.0, 'timeout_s': 1800}
+  breakout test 20260706: IS net   -209.8  OOS net    -51.7 (n=227, wr=0.62, pf=0.73) {'box_s': 180, 'max_box_frac': 0.5} {'sl_mult': 2.0, 'timeout_s': 1800}
+  breakout test 20260713: IS net   -166.8  OOS net    -58.9 (n=218, wr=0.75, pf=0.74) {'box_s': 180, 'max_box_frac': 0.5} {'sl_mult': 4.0, 'timeout_s': 1800}
+  breakout test 20260720: IS net   -140.3  OOS net   -113.6 (n=225, wr=0.55, pf=0.50) {'box_s': 180, 'max_box_frac': 0.5} {'sl_mult': 4.0, 'timeout_s': 300}
+  breakout test 20260727: IS net   -186.8  OOS net    -75.9 (n=229, wr=0.54, pf=0.61) {'box_s': 180, 'max_box_frac': 0.5} {'sl_mult': 4.0, 'timeout_s': 300}
+  breakout test 20260803: IS net   -198.9  OOS net   -114.0 (n=215, wr=0.71, pf=0.57) {'box_s': 180, 'max_box_frac': 0.5} {'sl_mult': 4.0, 'timeout_s': 1800}
+  breakout test 20260810: IS net   -254.0  OOS net    -82.8 (n=225, wr=0.74, pf=0.67) {'box_s': 180, 'max_box_frac': 0.5} {'sl_mult': 4.0, 'timeout_s': 1800}
+  breakout test 20260817: IS net   -218.1  OOS net     -7.8 (n=202, wr=0.81, pf=0.95) {'box_s': 180, 'max_box_frac': 0.5} {'sl_mult': 4.0, 'timeout_s': 1800}
+== breakout: OOS {'trades': 2007, 'net_eur': -639.1293103447857, 'pf': 0.6704874753329115, 'winrate': 0.6552067762830095, 'exp_eur': -0.3184500798927682, 'maxdd_eur': 646.2327586206573, 'avg_win_eur': 0.9889668283728957, 'avg_loss_eur': -2.8029200717559877, 'trades_per_day': 44.6} | stress net -933.6  (17s)
+  trend_pullback test 20260622: IS net   -141.0  OOS net    -38.0 (n=160, wr=0.60, pf=0.70) {'slow_s': 600, 'tau_s': 30, 'k': 0.4} {'sl_mult': 4.0, 'timeout_s': 300}
+  trend_pullback test 20260629: IS net   -127.6  OOS net    -38.7 (n=141, wr=0.61, pf=0.68) {'slow_s': 600, 'tau_s': 30, 'k': 0.4} {'sl_mult': 4.0, 'timeout_s': 300}
+  trend_pullback test 20260706: IS net   -105.9  OOS net    -51.8 (n=149, wr=0.58, pf=0.62) {'slow_s': 600, 'tau_s': 30, 'k': 0.4} {'sl_mult': 4.0, 'timeout_s': 300}
+  trend_pullback test 20260713: IS net   -111.8  OOS net    -62.2 (n=163, wr=0.53, pf=0.57) {'slow_s': 600, 'tau_s': 30, 'k': 0.4} {'sl_mult': 2.0, 'timeout_s': 300}
+  trend_pullback test 20260720: IS net   -131.8  OOS net    -85.9 (n=157, wr=0.46, pf=0.45) {'slow_s': 600, 'tau_s': 30, 'k': 0.4} {'sl_mult': 2.0, 'timeout_s': 300}
+  trend_pullback test 20260727: IS net   -184.7  OOS net    -37.8 (n=171, wr=0.60, pf=0.72) {'slow_s': 600, 'tau_s': 30, 'k': 0.4} {'sl_mult': 2.0, 'timeout_s': 300}
+  trend_pullback test 20260803: IS net   -185.3  OOS net    -73.5 (n=164, wr=0.34, pf=0.43) {'slow_s': 600, 'tau_s': 30, 'k': 0.4} {'sl_mult': 1.0, 'timeout_s': 300}
+  trend_pullback test 20260810: IS net   -165.8  OOS net    -48.0 (n=159, wr=0.75, pf=0.71) {'slow_s': 1800, 'tau_s': 30, 'k': 0.4} {'sl_mult': 4.0, 'timeout_s': 1800}
+  trend_pullback test 20260817: IS net   -104.8  OOS net    -43.0 (n=139, wr=0.75, pf=0.71) {'slow_s': 600, 'tau_s': 30, 'k': 0.4} {'sl_mult': 4.0, 'timeout_s': 1800}
+== trend_pullback: OOS {'trades': 1403, 'net_eur': -478.95689655168974, 'pf': 0.621450179875742, 'winrate': 0.5780470420527442, 'exp_eur': -0.34138053923855294, 'maxdd_eur': 487.27586206893676, 'avg_win_eur': 0.9695246396530584, 'avg_loss_eur': -2.137232059645811, 'trades_per_day': 31.177777777777777} | stress net -650.4  (35s)
+  momentum_trend test 20260622: IS net   -119.3  OOS net    -69.2 (n=154, wr=0.72, pf=0.62) {'look_s': 30, 'k': 0.6, 'slow_s': 900} {'sl_mult': 4.0, 'timeout_s': 1800}
+  momentum_trend test 20260629: IS net   -167.2  OOS net    -63.0 (n=180, wr=0.74, pf=0.68) {'look_s': 10, 'k': 0.4, 'slow_s': 900} {'sl_mult': 4.0, 'timeout_s': 1800}
+  momentum_trend test 20260706: IS net   -161.5  OOS net    -92.0 (n=194, wr=0.55, pf=0.54) {'look_s': 30, 'k': 0.6, 'slow_s': 900} {'sl_mult': 2.0, 'timeout_s': 1800}
+  momentum_trend test 20260713: IS net   -198.8  OOS net    -63.0 (n=169, wr=0.74, pf=0.67) {'look_s': 30, 'k': 0.6, 'slow_s': 900} {'sl_mult': 4.0, 'timeout_s': 1800}
+  momentum_trend test 20260720: IS net   -184.3  OOS net    -64.6 (n=179, wr=0.58, pf=0.62) {'look_s': 30, 'k': 0.6, 'slow_s': 900} {'sl_mult': 2.0, 'timeout_s': 1800}
+  momentum_trend test 20260727: IS net   -200.3  OOS net    -79.1 (n=187, wr=0.56, pf=0.57) {'look_s': 30, 'k': 0.6, 'slow_s': 900} {'sl_mult': 2.0, 'timeout_s': 1800}
+  momentum_trend test 20260803: IS net   -187.4  OOS net    -83.9 (n=179, wr=0.55, pf=0.54) {'look_s': 30, 'k': 0.6, 'slow_s': 900} {'sl_mult': 2.0, 'timeout_s': 1800}
+  momentum_trend test 20260810: IS net   -206.6  OOS net    -58.0 (n=208, wr=0.60, pf=0.67) {'look_s': 10, 'k': 0.4, 'slow_s': 900} {'sl_mult': 4.0, 'timeout_s': 300}
+  momentum_trend test 20260817: IS net   -195.1  OOS net    -41.1 (n=227, wr=0.60, pf=0.76) {'look_s': 10, 'k': 0.4, 'slow_s': 900} {'sl_mult': 4.0, 'timeout_s': 300}
+== momentum_trend: OOS {'trades': 1677, 'net_eur': -613.9051724137614, 'pf': 0.6263452003043407, 'winrate': 0.6231365533691116, 'exp_eur': -0.36607344807022146, 'maxdd_eur': 620.3017241379058, 'avg_win_eur': 0.9847549909256007, 'avg_loss_eur': -2.599642623308567, 'trades_per_day': 37.266666666666666} | stress net -781.4  (20s)
+control random: {
+ "sl_mult_1.0": {
+  "trades": 3921,
+  "net_eur": -1233.6551724136596,
+  "pf": 0.558408215661133,
+  "winrate": 0.3978576893649579,
+  "exp_eur": -0.31462768998053037,
+  "maxdd_eur": 1236.4741379309219,
+  "avg_win_eur": 1.0000000000000093,
+  "avg_loss_eur": -1.1832508142370495,
+  "trades_per_day": 65.35
+ },
+ "sl_mult_4.0": {
+  "trades": 2871,
+  "net_eur": -806.9568965516645,
+  "pf": 0.7294501543406295,
+  "winrate": 0.7582723789620341,
+  "exp_eur": -0.281071715970625,
+  "maxdd_eur": 820.7586206896165,
+  "avg_win_eur": 0.9994020559770744,
+  "avg_loss_eur": -4.297774023650945,
+  "trades_per_day": 47.85
+ }
+}

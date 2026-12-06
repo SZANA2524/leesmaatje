@@ -1,0 +1,4 @@
+data/
+data_synthetic/
+__pycache__/
+*.pyc
